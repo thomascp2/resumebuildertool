@@ -1,0 +1,33 @@
+JOHN DOE
+Email: john.doe@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Software developer with 3 years of experience in web development. Proficient in JavaScript and React.
+
+WORK EXPERIENCE
+
+Software Developer
+Tech Company Inc. | Jan 2021 - Present
+- Built websites
+- Wrote code
+- Fixed bugs
+- Worked with team members
+
+Junior Developer
+Startup XYZ | Jun 2019 - Dec 2020
+- Helped develop features
+- Learned new technologies
+- Attended meetings
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | 2015 - 2019
+- GPA: 3.5
+
+SKILLS
+- JavaScript
+- React
+- HTML/CSS
+- Git
+- Problem solving
